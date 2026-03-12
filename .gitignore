@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.log
+*.tmp
+.env
+models/
+*.safetensors
+*.bin
+*.gguf

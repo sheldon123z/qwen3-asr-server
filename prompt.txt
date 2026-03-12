@@ -1,0 +1,8 @@
+以下是语音转录的上下文提示，请据此提高专业术语的识别准确率。
+
+领域：电力系统与人工智能研究
+常见术语：
+- 电力系统：负荷频率控制(LFC)、自动发电控制(AGC)、经济调度、新能源消纳、光伏、风电、储能、微电网、配电网、变压器、潮流计算、电压稳定、无功补偿
+- 强化学习：多智能体强化学习(MARL)、PPO、SAC、MAPPO、奖励函数、状态空间、动作空间、策略梯度、Actor-Critic
+- 深度学习：Transformer、注意力机制、大语言模型(LLM)、微调、推理、embedding、tokenizer
+- 工具和框架：PyTorch、FastAPI、Docker、Kubernetes、Conda、vLLM、Ollama、Dify、LangChain

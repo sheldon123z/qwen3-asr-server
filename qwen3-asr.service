@@ -1,0 +1,17 @@
+[Unit]
+Description=Qwen3-ASR OpenAI-Compatible Transcription Server
+After=network.target
+
+[Service]
+Type=simple
+# 修改为你的用户名和路径
+User=zhengxiaodong
+WorkingDirectory=/home/zhengxiaodong/exps/qwen3-asr-server
+ExecStart=/bin/bash /home/zhengxiaodong/exps/qwen3-asr-server/start.sh
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
